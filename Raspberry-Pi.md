@@ -5,14 +5,14 @@ We start from a fresh new Raspbian install and a user gelato who is member of th
 ## Debian Packages
 
 `
-sudo apt-get install python-dev python-setuptools iceweasel
+sudo apt-get install python-dev python-setuptools iceweasel memcached python-memcache
 `
 
 ## Python Packages
 
 `sudo easy_install pip`
 
-`sudo pip install evdev web.py`
+`sudo pip install evdev web.py requests`
 
 
 ## Firefox Plugin
