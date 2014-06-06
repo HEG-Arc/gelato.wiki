@@ -5,7 +5,7 @@ We start from a fresh new Raspbian install and a user gelato who is member of th
 ## Debian Packages
 
 `
-sudo apt-get install python-dev python-setuptools
+sudo apt-get install python-dev python-setuptools iceweasel
 `
 
 ## Python Packages
