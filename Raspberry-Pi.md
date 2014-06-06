@@ -5,7 +5,7 @@ We start from a fresh new Raspbian install and a user gelato who is member of th
 ## Debian Packages
 
 `
-sudo apt-get install python-dev python-setuptools iceweasel memcached python-memcache uzbl matchbox unclutter
+sudo apt-get install python-dev python-setuptools memcached python-memcache uzbl matchbox unclutter nodm fbi
 `
 
 ## Python Packages
@@ -15,6 +15,6 @@ sudo apt-get install python-dev python-setuptools iceweasel memcached python-mem
 `sudo pip install evdev web.py requests`
 
 
-## Firefox Plugin
+## Configure
 
-Install the mozrepl
+http://blog.qruizelabs.com/2014/04/29/raspberrypi-kiosk-matchbox-uzbl/
