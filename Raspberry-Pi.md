@@ -14,3 +14,7 @@ sudo apt-get install python-dev python-setuptools iceweasel
 
 `sudo pip install evdev web.py`
 
+
+## Firefox Plugin
+
+Install the mozrepl
