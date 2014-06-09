@@ -18,3 +18,11 @@ sudo apt-get install python-dev python-setuptools rabbitmq-server uzbl matchbox 
 ## Configure
 
 http://blog.qruizelabs.com/2014/04/29/raspberrypi-kiosk-matchbox-uzbl/
+
+# GPIO
+
+* Tiroir 1 = 17
+* Tiroir 2 = 27
+* Tiroir 3 = 22
+* Porte = 23
+* Lock = 24
