@@ -5,7 +5,7 @@ We start from a fresh new Raspbian install and a user gelato who is member of th
 ## Debian Packages
 
 `
-sudo apt-get install python-dev python-setuptools rabbitmq-server uzbl matchbox unclutter nodm fbi python-daemon python-webpy
+sudo apt-get install python-dev python-setuptools rabbitmq-server uzbl matchbox unclutter nodm fbi python-daemon python-webpy memcached python-memcache
 `
 
 ## Python Packages
