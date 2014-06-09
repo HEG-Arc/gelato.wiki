@@ -12,7 +12,7 @@ sudo apt-get install python-dev python-setuptools rabbitmq-server uzbl matchbox 
 
 `sudo easy_install pip`
 
-`sudo pip install evdev requests`
+`sudo pip install evdev requests celery`
 
 
 ## Configure
