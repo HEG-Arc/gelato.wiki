@@ -5,14 +5,14 @@ We start from a fresh new Raspbian install and a user gelato who is member of th
 ## Debian Packages
 
 `
-sudo apt-get install python-dev python-setuptools memcached python-memcache uzbl matchbox unclutter nodm fbi python-daemon
+sudo apt-get install python-dev python-setuptools memcached python-memcache uzbl matchbox unclutter nodm fbi python-daemon python-webpy
 `
 
 ## Python Packages
 
 `sudo easy_install pip`
 
-`sudo pip install evdev web.py requests`
+`sudo pip install evdev requests`
 
 
 ## Configure
